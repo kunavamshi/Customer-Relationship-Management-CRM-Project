@@ -7,7 +7,7 @@ A full-stack CRM application built with React (Frontend) and Django REST Framewo
 **VAMSHI KUNA**
 
 - GitHub: [@kunavamshi](https://github.com/kunavamshi)
-- Email: 118479150+kunavamshi@users.noreply.github.com
+- Email: vamshikunaa@gmail.com
 
 ## Features
 
